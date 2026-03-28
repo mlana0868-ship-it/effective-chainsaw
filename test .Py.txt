@@ -1,1 +1,6 @@
 print("Hello BIS")
+name = input("Enter your age: ")
+print("--- welcome to BIS---")
+print("Hello " + name + "!")
+print("You are " + age +" years old.")
+print(Good luck in your studies ! ")
